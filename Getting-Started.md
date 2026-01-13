@@ -80,7 +80,7 @@ docker compose logs -f frontend
 
 ### 5. Access Audiovault
 
-- **Web Interface**: http://localhost:3000
+- **Web Interface**: http://localhost:2137
 - **API Documentation**: http://localhost:8000/docs
 - **API Redoc**: http://localhost:8000/redoc
 
@@ -94,7 +94,7 @@ docker compose logs backend | grep "password"
 
 ## First Login
 
-1. Open http://localhost:3000 in your browser
+1. Open http://localhost:2137 in your browser
 2. Click "Login" and use:
    - **Email**: `admin@example.com`
    - **Password**: The one you set or generated
@@ -131,6 +131,7 @@ docker compose logs backend | grep "password"
 ### Other Services
 
 See [Configuration Guide](WIKI_CONFIGURATION.md) for detailed instructions for:
+
 - Apple Music
 - Deezer
 - Tidal
@@ -183,7 +184,6 @@ services:
 
 1. **[Configure Streaming Services](WIKI_CONFIGURATION.md)** - Add your favorite music sources
 2. **[Learn Usage Basics](WIKI_USAGE.md)** - Download and manage music
-3. **[Setup Streaming](WIKI_STREAMING.md)** - Stream to your phone
 
 ## Useful Docker Commands
 
