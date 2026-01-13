@@ -1,4 +1,3 @@
-
 # Audiovault Wiki 🎵
 
 Welcome to the Audiovault documentation! This wiki contains comprehensive guides, tutorials, and reference documentation for using and developing Audiovault.
@@ -6,21 +5,26 @@ Welcome to the Audiovault documentation! This wiki contains comprehensive guides
 ## 📚 Quick Navigation
 
 ### Getting Started
+
 - **[Getting Started](WIKI_GETTING_STARTED.md)** - Installation, initial setup, and first steps
 - **[Quick Start Guide](../QUICKSTART.md)** - 5-minute setup for Docker
 
 ### Using Audiovault
+
 - **[Configuration](WIKI_CONFIGURATION.md)** - All available configuration options
-- **[Usage Guide](WIKI_USAGE.md)** - How to download, organize, and stream music (coming soon)
-- **[Streaming with Subsonic API](WIKI_STREAMING.md)** - Setup mobile apps and remote access (coming soon)
+- **[Usage Guide](WIKI_USAGE.md)** - How to download, organize, and stream music *(planned)*
+- **[Streaming Guide](WIKI_STREAMING.md)** - Configure Subsonic clients for mobile streaming
+
 - **[FAQ & Troubleshooting](../SUPPORT.md)** - Common issues and solutions
 
 ### For Developers
+
 - **[Architecture](WIKI_ARCHITECTURE.md)** - System design and component overview (coming soon)
 - **[Development Setup](../CONTRIBUTING.md#development-setup)** - Setting up your development environment
 - **[Contributing](../CONTRIBUTING.md)** - How to contribute to Audiovault
 
 ### Additional Resources
+
 - **[Security Policy](../SECURITY.md)** - Security information and best practices
 - **[Changelog](../CHANGELOG.md)** - Release notes and version history
 
@@ -31,15 +35,15 @@ Welcome to the Audiovault documentation! This wiki contains comprehensive guides
 ### I want to...
 
 **...download music from Spotify**
+
 - See [Getting Started](WIKI_GETTING_STARTED.md) → Setup Spotify integration
 
-**...stream music to my phone**
-- See [Streaming with Subsonic API](WIKI_STREAMING.md) (coming soon)
-
 **...help improve Audiovault**
+
 - See [Contributing](../CONTRIBUTING.md)
 
 **...troubleshoot a problem**
+
 - See [FAQ & Support](../SUPPORT.md)
 
 ---
@@ -52,4 +56,11 @@ Welcome to the Audiovault documentation! This wiki contains comprehensive guides
 - **[Support Guide](../SUPPORT.md)** - Detailed troubleshooting and support information
 
 ---
+
+## 🚀 Project Status
+
+- **Current Version**: v0.9.0
+- **Status**: Active Development (Beta)
+- **License**: [MIT](../LICENSE)
+
 
